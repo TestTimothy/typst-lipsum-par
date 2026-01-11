@@ -1,0 +1,12 @@
+[package]
+name = "lipsum-par"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Timothy Green"]
+license = "Unlicense"
+description = "Divide lorem ipsum text into paragraphs"
+homepage = ""
+repository = ""
+keywords = ["lorem ipsum", "text", "layout"]
+categories = ["layout"]
+
