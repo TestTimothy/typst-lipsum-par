@@ -5,8 +5,8 @@ entrypoint = "src/lib.typ"
 authors = ["Timothy Green"]
 license = "Unlicense"
 description = "Divide lorem ipsum text into paragraphs"
-homepage = ""
-repository = ""
+homepage = "https://github.com/TestTimothy/typst-lipsum-par"
+repository = "https://github.com/TestTimothy/typst-lipsum-par"
 keywords = ["lorem ipsum", "text", "layout"]
 categories = ["layout"]
 
