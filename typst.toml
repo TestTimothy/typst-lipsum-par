@@ -7,6 +7,6 @@ license = "Unlicense"
 description = "Divide lorem ipsum text into paragraphs"
 homepage = "https://github.com/TestTimothy/typst-lipsum-par"
 repository = "https://github.com/TestTimothy/typst-lipsum-par"
-keywords = ["lorem ipsum", "text", "layout"]
+keywords = ["lorem ipsum", "blind text", "dummy text", "layout", "test"]
 categories = ["layout"]
 
